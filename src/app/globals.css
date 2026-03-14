@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "../styles/kit.css";
+
+@theme {
+  --color-primary: #D4621A;
+  --color-secondary: #1A1A1A;
+  --color-accent: var(--kit-accent);
+  --color-background: var(--kit-bg);
+  --color-text: var(--kit-text);
+  --color-surface: var(--kit-surface);
+  --color-border: var(--kit-border);
+}
+
+:root {
+  --kit-bg: #0F0F0F;
+  --kit-surface: color-mix(in srgb, #0F0F0F 85%, #ffffff);
+  --kit-border: color-mix(in srgb, #0F0F0F 70%, #ffffff);
+  --kit-accent: #D4621A;
+  --kit-accent-dark: color-mix(in srgb, #D4621A 80%, #000000);
+  --kit-text: #F5F5F5;
+  --kit-text-muted: color-mix(in srgb, #F5F5F5 70%, transparent);
+  --kit-text-dim: color-mix(in srgb, #F5F5F5 45%, transparent);
+}
